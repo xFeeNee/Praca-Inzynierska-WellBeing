@@ -1,0 +1,26 @@
+{
+  "name": "wellbeing-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview --port 5174",
+    "project-update": "npm run build && node build.js"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/react": "18.2.21",
+    "@types/react-dom": "18.2.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.2.2",
+    "vite": "^7.0.0"
+  }
+}
